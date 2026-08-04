@@ -1,0 +1,48 @@
+{
+  "name": "projects/ai-practice-489716/locations/global/dataAgents/agent_eb8a3bc7-aec8-4e8d-b6b8-10582afcc7ef",
+  "display_name": "video_search_agent",
+  "labels": {
+    "published_context": "bq"
+  },
+  "create_time": "2026-07-30T05:51:50.915044388Z",
+  "update_time": "2026-07-30T05:51:56.407678462Z",
+  "data_analytics_agent": {
+    "staging_context": {
+      "options": {
+        "datasource": {},
+        "model": "MODEL_UNSPECIFIED"
+      },
+      "datasource_references": {
+        "bq": {
+          "table_references": [
+            {
+              "project_id": "ai-practice-489716",
+              "dataset_id": "video_search",
+              "table_id": "embeddings"
+            }
+          ]
+        }
+      },
+      "user_functions": {}
+    },
+    "published_context": {
+      "options": {
+        "datasource": {},
+        "model": "MODEL_UNSPECIFIED"
+      },
+      "datasource_references": {
+        "bq": {
+          "table_references": [
+            {
+              "project_id": "ai-practice-489716",
+              "dataset_id": "video_search",
+              "table_id": "embeddings"
+            }
+          ]
+        }
+      },
+      "user_functions": {}
+    },
+    "last_published_context": {}
+  }
+}
